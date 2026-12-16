@@ -1,0 +1,21 @@
+## .NET build output
+bin/
+obj/
+*.user
+*.suo
+
+## Local SQLite databases (auto-created on first run)
+*.db
+*.db-shm
+*.db-wal
+
+## IDE / OS
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+## Test results
+TestResults/
+coverage/
